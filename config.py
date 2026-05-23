@@ -1,7 +1,7 @@
 # config.py - Feature Flags para control de versiones
 # Laboratorio 8 - Ingeniería de Software II
 
-VERSION = "1.0"
+VERSION = "2.0"
 
 # ── Feature Flags ──────────────────────────────────────────
 FEATURE_FLAGS = {
