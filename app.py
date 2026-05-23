@@ -55,7 +55,7 @@ def run():
     if FEATURE_FLAGS["user_input"]:
         name = input(strings["ask_name"]).strip()
         if not name:
-            name = "usuario"
+            name = "Invitado"
     else:
         name = "Mundo"
 
